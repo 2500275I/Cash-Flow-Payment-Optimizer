@@ -1,0 +1,6 @@
+{
+  "name": "Cash Flow & Payment Optimizer",
+  "description": "Smart invoice management and cash flow optimizer with AI extraction, dynamic payment timers, early discount tracking, and date simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
